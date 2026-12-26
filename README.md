@@ -34,7 +34,7 @@ You do not need to write code. Pick something small, comment on the issue, and o
 | Time | What you can do | Where to start |
 |---|---|---|
 | 2 to 5 min | Fix a typo, share a tip, report a broken link | [time: 5 min](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues?q=is%3Aopen+label%3A%22time%3A+5+min%22) |
-| 10 to 15 min | Proofread a guide, add a cheatsheet, log an error you fixed | [time: 15 min](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues?q=is%3Aopen+label%3A%22time%3A+15+min%22) |
+| 10 to 15 min | Proofread a guide, add a cheat sheet, log an error you fixed | [time: 15 min](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues?q=is%3Aopen+label%3A%22time%3A+15+min%22) |
 | 20+ min | Write a new guide | [write a guide](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues?q=is%3Aopen+label%3A%22write+a+guide%22) |
 
 All beginner-friendly tasks: [good first issues](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues?q=is%3Aopen+label%3A%22good+first+issue%22). Never opened a pull request? Try [First Contributions](https://github.com/firstcontributions/first-contributions).
@@ -65,7 +65,7 @@ If the vault saves you time, a [star](https://github.com/Huerte/Vault-of-Forbidd
 | Section | Description |
 |---|---|
 | [docs](#docs) | Structured how-to guides and technical write-ups |
-| [cheatsheets](#cheatsheets) | One-page quick reference cards |
+| [cheatsheets](#cheatsheets) | One-page quick-reference cards |
 | [logs](#logs) | Dated troubleshooting and incident entries |
 | [notes](#notes) | Random personal tips, tricks, and miscellaneous stuff |
 | [templates](#templates) | Standardized templates for creating new guides and entries |
@@ -92,7 +92,7 @@ Vault-of-Forbidden-Knowledge/
 
 ## [docs](docs/)
 
-Pure structured how-to guides and technical documentation. Step-by-step instructions live here.
+This section contains step-by-step guides and technical documentation.
 
 Keep seeing a word you do not know? It is probably in the [Glossary](docs/glossary.md).
 
@@ -102,7 +102,7 @@ Keep seeing a word you do not know? It is probably in the [Glossary](docs/glossa
 <br>
 
 <details>
-<summary><a href="docs/programming-dev/languages/">languages</a></summary>
+<summary><a href="docs/programming-dev/languages/">languages/</a></summary>
 
 - [Create and Activate a Python Virtual Environment](docs/programming-dev/languages/create-python-virtualenv.md)
 - [Install Python on Windows and Check PATH](docs/programming-dev/languages/install-python-windows.md)
@@ -112,10 +112,10 @@ Keep seeing a word you do not know? It is probably in the [Glossary](docs/glossa
 <details>
 <summary><a href="docs/programming-dev/databases/">databases/</a></summary>
 
-- [Finding PostgreSQL Port](docs/programming-dev/databases/Postgres/port/finding-port.md)
+- [Find the PostgreSQL Port](docs/programming-dev/databases/Postgres/port/finding-port.md)
 - [Reset PostgreSQL Password (Windows Script)](docs/programming-dev/databases/Postgres/reset-password/reset_pg_pas-windows.bat)
 - [Reset PostgreSQL Password on Windows (Script Explanation and Safety)](docs/programming-dev/databases/Postgres/reset-password/reset-postgres-password-windows.md)
-- [Backup and Restore PostgreSQL with pg_dump](docs/programming-dev/databases/Postgres/backup-and-restore/pg-dump-guide.md)
+- [Back Up and Restore PostgreSQL with pg_dump](docs/programming-dev/databases/Postgres/backup-and-restore/pg-dump-guide.md)
 
 </details>
 <details>
@@ -164,7 +164,7 @@ Keep seeing a word you do not know? It is probably in the [Glossary](docs/glossa
 <details>
 <summary><a href="docs/it-fundamentals/networking/">networking/</a></summary>
 
-- [Diagnosing a No-Internet Connection on Windows](docs/it-fundamentals/networking/diagnosing-no-internet-connection.md)
+- [Troubleshoot a Lost Internet Connection on Windows](docs/it-fundamentals/networking/diagnosing-no-internet-connection.md)
 - [Find Your Local IP Address on Windows](docs/it-fundamentals/networking/find-local-ip-windows.md)
 - [Common Network Ports Reference](docs/it-fundamentals/networking/common-ports-reference.md)
 - [Kill the Process That Is Using a Port on Windows](docs/it-fundamentals/networking/kill-process-on-port-windows.md)
@@ -194,18 +194,19 @@ Keep seeing a word you do not know? It is probably in the [Glossary](docs/glossa
 
 ## [cheatsheets](cheatsheets/)
 
-Single-page quick reference cards for frequently used commands, syntax, and shortcuts.
+Single-page quick-reference cards for frequently used commands, syntax, and shortcuts.
 
-- [Git Command Cheatsheet](cheatsheets/git-cheatsheet.md)
-- [Windows Keyboard Shortcuts Cheatsheet](cheatsheets/windows-keyboard-shortcuts.md)
-- [Windows CMD vs PowerShell Cheatsheet](cheatsheets/windows-cmd-powershell.md)
-- [Visual Studio Code Shortcuts Cheatsheet](cheatsheets/vscode-shortcuts.md)
-- [Linux Terminal Basics Cheatsheet](cheatsheets/linux-terminal-basics.md)
-- [Python venv and pip Cheatsheet](cheatsheets/python-venv-pip.md)
-- [SQL Basics Cheatsheet](cheatsheets/sql-basics.md)
-- [Docker Basics Cheatsheet](cheatsheets/docker-basics.md)
-- [PostgreSQL psql Commands Cheatsheet](cheatsheets/psql-commands.md)
-----
+- [Git Command Cheat Sheet](cheatsheets/git-cheatsheet.md)
+- [Windows Keyboard Shortcuts Cheat Sheet](cheatsheets/windows-keyboard-shortcuts.md)
+- [Windows CMD vs. PowerShell Cheat Sheet](cheatsheets/windows-cmd-powershell.md)
+- [Visual Studio Code Shortcuts Cheat Sheet](cheatsheets/vscode-shortcuts.md)
+- [Linux Terminal Basics Cheat Sheet](cheatsheets/linux-terminal-basics.md)
+- [Python venv and pip Cheat Sheet](cheatsheets/python-venv-pip.md)
+- [SQL Basics Cheat Sheet](cheatsheets/sql-basics.md)
+- [Docker Basics Cheat Sheet](cheatsheets/docker-basics.md)
+- [PostgreSQL psql Commands Cheat Sheet](cheatsheets/psql-commands.md)
+
+---
 
 ## [logs](logs/)
 
@@ -274,7 +275,7 @@ chore/short-description   # Repository maintenance
 
 ```
 # Good
-git commit -m "feat: add guide for finding postgres port"
+git commit -m "feat: add guide for finding the PostgreSQL port"
 git commit -m "fix: correct typo in ngrok setup command"
 git commit -m "chore: reorganize assets folder"
 
@@ -308,9 +309,9 @@ Images: assets/images/docs/programming-dev/databases/setup-postgresql/
    git push origin feat/your-feature
    ```
 
-2. Open a Pull Request against `Huerte/Vault-of-Forbidden-Knowledge:main` on GitHub.
+2. Open a pull request against `Huerte/Vault-of-Forbidden-Knowledge:main` on GitHub.
 
-3. In the PR description, briefly explain: what you added or changed, and why it's useful.
+3. In the PR description, briefly explain what you changed and why it helps.
 
 ---
 
@@ -320,7 +321,7 @@ Images: assets/images/docs/programming-dev/databases/setup-postgresql/
 Yes. Everything here is under the [MIT License](LICENSE). Keeping a link back to the repo is appreciated but not required.
 
 **Do I need to know how to code to contribute?**
-No. Most tasks on the [good first issues](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues?q=is%3Aopen+label%3A%22good%20first%20issue%22) board are writing, proofreading, or sharing a tip. If you can write a forum post, you can contribute.
+No. Most tasks on the [good first issues](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues?q=is%3Aopen+label%3A%22good%20first%20issue%22) board involve writing, proofreading, or sharing a tip. If you can write a forum post, you can contribute.
 
 **How do I suggest a topic for a new guide?**
 Open an issue with the **Request a Guide** template from the [issue tracker](https://github.com/Huerte/Vault-of-Forbidden-Knowledge/issues/new/choose). A maintainer will label it so someone can pick it up.
